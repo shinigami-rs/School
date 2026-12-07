@@ -7,12 +7,12 @@ import pickle
 with open("student.dat","wb") as w:
     num=int(input("Enter the number of student"))
 
-    x=[]
+    x={}
     for i in range(num):
         name=input("Name:")
         roll=int(input("Roll_No.;"))
         mark=int(input("Mark;"))
-        x+=[name,roll,mark]
+        x[roll]={"Name":name,"Mark":mark}
     pickle.dump(x,w)
 with open ("student.dat","rb") as r:
     while True:
